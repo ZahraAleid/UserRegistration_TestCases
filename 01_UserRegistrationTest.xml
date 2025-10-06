@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/zahra/IdeaProjects/Week6Homework/src/test/java/github/clruswaysda/registration/T01UserRegistration.java">
+        <classes>
+            <class name="github.clruswaysda.registration.T01UserRegistration">
+                <methods>
+                    <include name="positiveTest"/>
+                    <include name="test_001_ValidSSN"/>
+                    <include name="test_002_verifySSNPlaceholderText"/>
+                    <include name="test_003_verifySSNFieldIsRequired"/>
+                    <include name="test_004_invalidSSNFormat"/>
+                    <include name="test_005_nonNumericCharacters"/>
+                    <include name="test_006_passwordTooShort"/>
+                    <include name="test_007_passwordUppercaseRequired"/>
+                    <include name="test_008_passwordLowercaseRequired"/>
+                    <include name="test_009_passwordDigitRequired"/>
+                    <include name="test_010_passwordValidSubmission"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
